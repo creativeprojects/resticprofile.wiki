@@ -47,7 +47,8 @@ The output logs can be sent through the SSH output pipe back to the instance who
 
 ## Questions
 
-- Is the default to leave or to delete configuration and keys?
+- Which name for the separate program? `resticcommander` sounds like a good choice to keep the same unreadability :)
+- Is the default to leave or to delete configuration and keys? (probably leave)
 - When using a template on a profile, where should the template be resolved, on the client or on the server?
 - How do we want to handle deployment (and updates) of restic and/or resticprofile? (**security concerns**)
 - The server can run as a daemon, or triggered by systemd/crond.
